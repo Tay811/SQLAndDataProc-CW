@@ -1,0 +1,6 @@
+plan_name,duration_months,price,access_level
+Basic,1,29.99,Standard
+Standard,3,79.99,Standard
+Premium,6,149.99,Premium
+VIP,12,299.99,Full
+Student,1,19.99,Limited
